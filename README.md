@@ -1,1 +1,1 @@
-# silverspringmtg.github.io
+# joseph62.github.io/silverspringmtg
