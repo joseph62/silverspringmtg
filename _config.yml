@@ -21,9 +21,9 @@
 title: "Silver Spring Magic: The Gathering"
 email: ""
 description: >- # this means to ignore newlines until "baseurl:"
-  A group of Magic: The Gathering players that regularly meet
+  A group of Magic: The Gathering players who regularly meet
   in the Downtown Silver Spring, Maryland area.
-baseurl: "/site" # the subpath of your site, e.g. /blog
+baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://silverspringmtg.com" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
 # github_username:  jekyll
